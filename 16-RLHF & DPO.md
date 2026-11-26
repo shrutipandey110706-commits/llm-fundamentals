@@ -14,6 +14,7 @@ Consider the prompt:
 
 **Response A:**
 
+
 Plants use sunlight to make their own food. Sunlight provides the energy they need for this process.
 
 **Response B:**
