@@ -18,6 +18,7 @@ To interpret `it`, the model can use information from the word `animal` and the 
 
 Self-attention helps the model calculate which tokens contribute information when processing another token.
 
+
 ## 3. Query, Key, and Value
 
 Self-attention uses three learned vector representations:
