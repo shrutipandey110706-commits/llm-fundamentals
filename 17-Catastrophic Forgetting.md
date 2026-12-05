@@ -10,7 +10,7 @@ For example, a model may perform well on general translation tasks before fine-t
 
 This outcome is possible, but it is not guaranteed.
 
-## 2. Example
+## 2. Example-
 
 Imagine a model has these capabilities before additional training:
 
