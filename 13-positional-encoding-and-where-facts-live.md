@@ -15,6 +15,7 @@ For example:
 - `The dog chased the cat.`
 - `The cat chased the dog.`
 
+
 The words are similar, but their order changes who chased whom.
 
 ## 2. Why Is Positional Information Important?
