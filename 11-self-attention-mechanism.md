@@ -24,6 +24,7 @@ Self-attention helps the model calculate which tokens contribute information whe
 Self-attention uses three learned vector representations:
 
 - **Query (Q):** Represents what a token is looking for when comparing information.
+- 
 - **Key (K):** Represents information used to calculate how relevant another token is.
 - **Value (V):** Contains information that contributes to the attention output.
 
