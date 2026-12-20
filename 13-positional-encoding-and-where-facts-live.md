@@ -12,6 +12,7 @@ Token order matters because the same words in a different order can express diff
 
 For example:
 
+
 - `The dog chased the cat.`
 - `The cat chased the dog.`
 
